@@ -19,5 +19,7 @@ You can treat RudeFox icon/shortcut as the Recycle Bin and just drop files over 
 1. Create a shortcut of RudeFox on Desktop
 2. Drag and drop files over the shortcut.
 
+![Drag and drop over RudeFox icon](http://i68.tinypic.com/2ceous.png)
+
 ## Drag and drop files over the Main Window
 You can also drag and drop files from windows explorer onto the main window.
