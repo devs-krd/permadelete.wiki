@@ -11,7 +11,7 @@ By having a shortcut of RudeFox in the "Send To" folder of Windows, you can righ
 
 **Tip:** you can rename the shortcut to hell, this way you can send files to hell 😈 
 
-![Send to RudeFox](http://i66.tinypic.com/2uz76kk.png)
+![Send to RudeFox](http://i65.tinypic.com/2amf04.png)
 
 ## Dragging and dropping over the app icon/shortcut
 You can treat RudeFox icon/shortcut as the Recycle Bin and just drop files over it:
