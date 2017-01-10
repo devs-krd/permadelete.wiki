@@ -13,6 +13,9 @@ By having a shortcut of RudeFox in the "Send To" folder of Windows, you can righ
 
 ![Send to RudeFox](http://i65.tinypic.com/2amf04.png)
 
+And when you see this dialog, click "Delete":
+
+![Confirmation Dialog](http://i68.tinypic.com/2z4adc3.png)
 ## Dragging and dropping over the app icon/shortcut
 You can treat RudeFox icon/shortcut as the Recycle Bin and just drop files over it:
 
