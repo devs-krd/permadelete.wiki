@@ -1,4 +1,7 @@
-There are many ways to delete files and folders via RudeFox. Here are the most fun and easiest ones:
+## Table of contents
+ - [Send to RudeFox](#send-to-rudefox)
+ - [Dragging and dropping over the app icon/shortcut](#dragging-and-dropping-over-the-app-iconshortcut)
+ - [Drag and drop files over the Main Window](#drag-and-drop-files-over-the-main-window)
 
 ## Send to RudeFox
 By having a shortcut of RudeFox in the "Send To" folder of Windows, you can right click on anything and select "Send To > Rude Fox". Neat eh?
@@ -16,6 +19,7 @@ By having a shortcut of RudeFox in the "Send To" folder of Windows, you can righ
 And when you see this dialog, click "Delete":
 
 ![Confirmation Dialog](http://i68.tinypic.com/2z4adc3.png)
+
 ## Dragging and dropping over the app icon/shortcut
 You can treat RudeFox icon/shortcut as the Recycle Bin and just drop files over it:
 
