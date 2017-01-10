@@ -1,6 +1,5 @@
 There are many ways you can delete stuff with RudeFox, but here are the most fun of them:
 
-## Table of contents
  - [Send to RudeFox](#send-to-rudefox)
  - [Dragging and dropping over the app icon/shortcut](#dragging-and-dropping-over-the-app-iconshortcut)
  - [Drag and drop files over the Main Window](#drag-and-drop-files-over-the-main-window)
