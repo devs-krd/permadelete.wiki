@@ -2,3 +2,4 @@ Welcome to the Permadelete wiki! you can download the latest release [here](http
 
 ## Useful articles
  - [[How to use Permadelete|How to use Permadelete]]
+ - [[How Permadelete Works|How Permadelete Works]]
