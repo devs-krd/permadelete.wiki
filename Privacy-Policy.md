@@ -1,6 +1,6 @@
 ## Information collected
  
-Permadelete does not collect any information. However it does access the files and folders on your file system that you choose to shred. Additionally, if you download the app through Windows Store, the Windows Store and Windows app host collects data on usage, for example, who bought/used the app and crash reports. Otherwise if you downloaded the app through our official website, the app collects crash reports to improve user experience.
+Permadelete does not collect any information. However it does access the files and folders on your system that you choose to shred. Additionally, we also collect crash reports to improve user experience.
 
 ## Use of information
  
