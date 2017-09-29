@@ -1,6 +1,6 @@
 ## Information collected
  
-Permadelete does not collect any information. However it does access the files and folders on your system that you choose to shred. Additionally, we also collect crash reports to improve user experience.
+Permadelete does not collect any information. However it does access the files and folders on your system (this includes your documents) that you choose to shred. Additionally, we also collect crash reports to improve user experience.
 
 ## Use of information
  
